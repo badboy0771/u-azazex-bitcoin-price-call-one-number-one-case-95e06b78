@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-azazex-bitcoin-price-call-one-number-one-case-95e06b78",
+  "phase": "dev",
+  "bundle_sha256": "7ee7fa6c517874824982b00c066ca402b0886680cc123bd4f80e2774ad1915ae",
+  "dataset_sha256": null,
+  "harness_version": "harness@95cb9c582768a55a729b1592bd7dd8a29ced2bea74517f9adb0fc14b35459d24 node v26.13.1",
+  "scorer_version": "scorer@d53a56c4e54f95267e6c0c0334f2dedb19e58cfb7c8d99bd7b7f32c719a91b4b program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "295dd44fb41233a4f9eda434f42770a04ca456c68d63ffa7d7732bd6ad66805e",
+      "size": 81148
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "7c490662ad3a19d9c9fe79ee00bb52b75605d96ee458afafbd8fc1c72df89dc8",
+      "size": 18099199
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "fe6a2fb009b5df0c6b008cb87b9b8dfeab60caedcbbfddb95c12c4ff3d711bc3",
+      "size": 26952
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "304c143ad5e6935bcbb58682d4207328ebe30cfeb5a05302fdf98a6494179285",
+      "size": 22001
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "976f7e71fca9b63a1a8168d75d0e5f2216bf67be28f0b5f31677167758408a4a",
+      "size": 22001
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "08318e3a4b48fb6fbc9772e00032892de195372054cfcc780692da8b037c03e0",
+      "size": 3422537
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "c991e62c5bf2aa6e55d284fd2b7181b38105f3d8e73d6d1be963bc8f29164ac1",
+      "size": 85
+    }
+  ]
+}
